@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+Report.txt
+.vscode/
+.DS_Store
